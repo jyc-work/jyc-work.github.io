@@ -1,1 +1,10 @@
-{}
+{
+  "shareAI-lab/learn-claude-code": "448c75bb596917ad196cc1fb7558f459c5c50fdd",
+  "earendil-works/pi": "985a1a9d7b58ed673ffd03e67510512115786897",
+  "Snailclimb/JavaGuide": "2396368b87f709950cac95fe9eea75afa9230515",
+  "apache/kafka": "9d0410b774e04eec82bcb159b97581b17ffaf2c4",
+  "fullstack-hy2020/fullstack-hy2020.github.io": "9c24482abcf387699d0f36bcdff5811dbe2ce5a7",
+  "donnemartin/system-design-primer": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+  "datawhalechina/diy-llm": "1fba09c35301f6cd686716d66bd70efb690abc19",
+  "weiruihhh/cs336_note_and_hw": "260ed68e9f93cee962b39da25fddd143102691c5"
+}
